@@ -1,4 +1,20 @@
-# HMS Medico QA documentation
+# HMS Medico QA Audit
+
+**113 distinct bugs · 25 verified live twice · 5 priority findings**
+
+[Read the 232-word report](result/report.md) · [Browse all 25 live bugs](bugs-vercel/) · [Open the audit plan](audit/audit-plan.md)
+
+### Priority findings
+
+| Area | What went wrong | Evidence |
+| --- | --- | --- |
+| Pharmacy | Expired medicine was accepted for dispensing and stock decreased. | [Live](bugs-vercel/BUG-18.md) · [Local](bugs-source/BUG-18.md) |
+| Medical records | Adding a second prescription removed the first. | [Live](bugs-vercel/BUG-06.md) · [Local](bugs-source/BUG-06.md) |
+| Laboratory | An order saved from a visit was missing from the lab queue. | [Live](bugs-vercel/BUG-08.md) · [Local](bugs-source/BUG-08.md) |
+| Billing | Submitting the same receipt twice reduced the balance twice. | [Live](bugs-vercel/BUG-53.md) · [Local](bugs-source/BUG-53.md) |
+| Billing | An invoice for three units at 50 showed a total of 50. | [Live](bugs-vercel/BUG-07.md) · [Local](bugs-source/BUG-07.md) |
+
+### Documentation
 
 | Folder | Contents |
 | --- | --- |
