@@ -4,6 +4,12 @@
 
 [Read the 232-word report](result/report.md) · [Browse all 25 live bugs](bugs-vercel/) · [Open the audit plan](audit/audit-plan.md)
 
+### Evidence of Codex use
+
+Codex was the only AI tool used for this audit. The recording and the photo of the laptop screen document Codex in use during the audit.
+
+[Watch the recording](https://youtu.be/_KmLyn4MKoY) · [View the laptop screen photo](media/IMG_20261208_164636.jpg) · [Media notes](media/README.md)
+
 ### Priority findings
 
 | Area | What went wrong | Evidence |
